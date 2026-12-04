@@ -6,9 +6,7 @@ Website: https://workwithbot.com
 
 ## Get started
 
-Set up WorkWithBot through Grok Bot: add the WorkWithBot bot template, and the bot installs the desktop app and pairs with it, asking for your approval along the way.
-
-Bot template: coming soon.
+[Create your Grok Bot](https://x.ai/bot/smvtiKIllGrdg6I_b70Iy) from the WorkWithBot template. It creates a Grok Bot that sets up and pairs WorkWithBot on your Mac.
 
 ## Platforms
 
