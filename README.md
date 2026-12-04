@@ -6,7 +6,7 @@ Website: https://workwithbot.com
 
 ## Get started
 
-[Create your Grok Bot](https://x.ai/bot/smvtiKIllGrdg6I_b70Iy) from the WorkWithBot template. It creates a Grok Bot that sets up and pairs WorkWithBot on your Mac.
+[Create your Grok Bot](https://x.ai/bot/smvtiKIllGrdg6I_b70Iy) from the WorkWithBot template. It creates a Grok Bot that sets up and pairs WorkWithBot on your Mac. Requires [Grok Bot](https://grok.com/product/bot).
 
 ## Platforms
 
