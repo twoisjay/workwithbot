@@ -10,6 +10,10 @@ Set up WorkWithBot through Grok Bot: add the WorkWithBot bot template, and the b
 
 Bot template: coming soon.
 
+## Platforms
+
+WorkWithBot currently runs on macOS. Linux and Windows support is planned.
+
 ## Apps
 
 - **Mouse battery**: reads the battery level of your wireless mouse. Requires macOS and Python 3.
